@@ -125,7 +125,6 @@
 </div>
 
 <script>
-const ENCRYPTED_DATA = "DAN_CHUOI_MA_HOA_VAO_DAY";
 const data = [
   { cau: "Hình thức nào dưới đây được xem là đỉnh cao của phép biện chứng?", a: "Logic học của A-ri-xtốt.", b: "Phép biện chứng thời cổ đại.", c: "Thuật ngụy biện trong thời kỳ trung cổ.", d: "Phép biện chứng duy vật Mác - Lênin.", dung: "D" },
   { cau: "Trong các yếu tố sau, yếu tố nào quy định bản chất của thế giới quan tôn giáo?", a: "Thái độ.", b: "Niềm tin.", c: "Lý tưởng.", d: "Tri thức.", dung: "B" },
@@ -300,7 +299,7 @@ const data = [
   { cau: "Nhà nước là thiết chế tương ứng với hình thái ý thức xã hội nào sau đây?", a: "Chính trị.", b: "Khoa học.", c: "Triết học.", d: "Tôn giáo.", dung: "A" },
   { cau: "Vai trò của cải cách xã hội đối với cách mạng xã hội?", a: "Cải cách xã hội không có ảnh hưởng gì tới cách mạng xã hội.", b: "Cải cách xã hội thúc đẩy quá trình tiến hóa xã hội, từ đó tạo tiền đề cho cách mạng xã hội.", c: "Cải cách xã hội không có quan hệ với cách mạng xã hội.", d: "Cải cách xã hội của lực lượng xã hội tiến bộ và trong hoàn cảnh nhất định trở thành bộ phận hợp thành của cách mạng xã hội.", dung: "B" },
   { cau: "Theo C. Mác, yếu tố đầu tiên đảm bảo sự tồn tại của con người và của xã hội là gì?", a: "Sản xuất vật chất.", b: "Duy trì trật tự xã hội.", c: "Xây dựng quy tắc.", d: "Nghiên cứu khoa học.", dung: "A" },
-    { cau: "Những hình thức cơ bản trong kiểu nhà nước phong kiến?", a: "Quân chủ lập hiến; cộng hòa", b: "Cộng hòa đại nghị; cộng hòa tổng thống", c: "Quân chủ tập quyền; quân chủ phân quyền", d: "Chính thể quân chủ; chính thể cộng hòa", dung: "C" },
+  { cau: "Những hình thức cơ bản trong kiểu nhà nước phong kiến?", a: "Quân chủ lập hiến; cộng hòa", b: "Cộng hòa đại nghị; cộng hòa tổng thống", c: "Quân chủ tập quyền; quân chủ phân quyền", d: "Chính thể quân chủ; chính thể cộng hòa", dung: "C" },
   { cau: "Vai trò của đấu tranh giai cấp trong xã hội có đối kháng giai cấp là gì?", a: "Thúc đẩy lực lượng sản xuất phát triển.", b: "Là động lực trực tiếp quan trọng của sự phát triển xã hội.", c: "Thay thế các hình thái kinh tế xã hội từ thấp đến cao.", d: "Lật đổ ách thống trị của giai cấp thống trị.", dung: "B" },
   { cau: "Cuộc cách mạng nào ở Tây Âu thời kỳ cận đại được C. Mác gọi là cuộc cách mạng có quy mô toàn Châu Âu và có ý nghĩa lớn đối với sự ra đời trật tự mới?", a: "Cuộc cách mạng ở Anh giữa thế kỷ XVII và cách mạng Pháp cuối thế kỷ XVIII.", b: "Cuộc cách mạng ở Ý và ở Áo.", c: "Cuộc cách mạng tư sản Pháp năm 1789.", d: "Cuộc cách mạng ở Hà Lan và Ý.", dung: "A" },
   { cau: "Hình thức phát triển của xã hội diễn ra một cách tuần tự, với những biến đổi cục bộ trong một hình thái kinh tế - xã hội nhất định được gọi là gì?", a: "Cách mạng xã hội.", b: "Cải cách xã hội.", c: "Đổi mới xã hội.", d: "Tiến hóa xã hội.", dung: "D" },
@@ -353,7 +352,6 @@ const data = [
   { cau: "Chọn phương án điền vào chỗ trống hoàn thiện luận điểm của C. Mác: “Tôi coi sự phát triển của những hình thái kinh tế - xã hội là một quá trình lịch sử -…”?", a: "Tất yếu.", b: "Tự nhiên.", c: "Khách quan.", d: "Đi lên.", dung: "B" },
   { cau: "Theo triết học Mác - Lênin, con người là thực thể tự nhiên mang bản tính gì?", a: "Tinh thần.", b: "Sinh học.", c: "Văn hóa.", d: "Xã hội.", dung: "D" }
 ];
-// === CHỐNG BẺ KHÓA & CHỐNG INSPECT ===
 document.addEventListener("contextmenu", e => e.preventDefault());
 document.addEventListener("keydown", e => {
   if (
